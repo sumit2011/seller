@@ -1,0 +1,26 @@
+# Labeler configuration
+backend:
+  - changed-files:
+      - any-glob-to: ['catalog-backend/**']
+      - any-glob-to: ['*.java', 'pom.xml']
+
+frontend:
+  - changed-files:
+      - any-glob-to: ['apps/web/**']
+      - any-glob-to: ['*.tsx', '*.ts', '*.jsx', '*.js', 'package.json']
+
+documentation:
+  - changed-files:
+      - any-glob-to: ['*.md', 'docs/**']
+
+docker:
+  - changed-files:
+      - any-glob-to: ['Dockerfile', 'docker-compose*.yml', '.dockerignore']
+
+ci-cd:
+  - changed-files:
+      - any-glob-to: ['.github/**']
+
+security:
+  - changed-files:
+      - any-glob-to: ['**/security/**', '**/auth/**']

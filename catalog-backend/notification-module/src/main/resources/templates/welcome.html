@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to Product Catalogue</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .container {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px 8px 0 0;
+            text-align: center;
+        }
+        .content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 0 0 8px 8px;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+        .features {
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #f3f4f6;
+            border-radius: 4px;
+        }
+        .features ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .features li {
+            padding: 8px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Welcome to Product Catalogue!</h1>
+        </div>
+        <div class="content">
+            <p>Hi <span th:text="${userName}">User</span>,</p>
+            <p>We're excited to have you on board! Product Catalogue makes it easy to create and share your digital product catalogue with customers worldwide.</p>
+            
+            <div class="features">
+                <h3>What you can do:</h3>
+                <ul>
+                    <li>✓ Create your online store in minutes</li>
+                    <li>✓ Add and manage your products</li>
+                    <li>✓ Organize products into categories</li>
+                    <li>✓ Track orders and analytics</li>
+                    <li>✓ Share your catalogue with anyone</li>
+                </ul>
+            </div>
+            
+            <a href="#" class="button">Get Started</a>
+            
+            <p style="margin-top: 20px;">If you have any questions, our support team is here to help.</p>
+        </div>
+        <div class="footer">
+            <p>&copy; <span th:text="${year}">2024</span> Product Catalogue. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

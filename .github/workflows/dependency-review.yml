@@ -1,0 +1,30 @@
+name: Dependency Review
+
+on:
+  pull_request:
+    branches: [ main, develop ]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  dependency-review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Dependency Review (Backend)
+        uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
+          fail-on-severity: moderate
+          deny-licenses: GPL-3.0
+
+      - name: Dependency Review (Frontend)
+        uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
+          fail-on-severity: moderate
+          deny-licenses: GPL-3.0
